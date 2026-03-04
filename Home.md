@@ -1,16 +1,16 @@
-# Compassion as Measurement Framework  
+# Compassion as Measurement — Narrative Model 
 慈悲的测量框架
 
 Welcome to the project wiki.
 
 This wiki documents the conceptual structure of the  
-**Compassion as Measurement** framework —  
-a research framework for understanding how choices are generated and
+**Compassion as Measurement— Narrative Model — **  
+a research Model  for understanding how choices are generated and
 reshaped under uncertainty.
 
 欢迎来到本项目的 Wiki。
 
-本 Wiki 用于系统化记录「慈悲的测量」框架，
+本 Wiki 用于系统化记录「慈悲的测量」叙事模型，
 这是一个用于理解与分析：
 
 在不确定情境中，
@@ -26,7 +26,7 @@ It focuses on a deeper question:
 
 **How does judgment reshape what can be chosen?**
 
-本框架关注的不是：
+本模型关注的不是：
 应该选什么结果，
 
 而是：
@@ -37,13 +37,13 @@ It focuses on a deeper question:
 
 ## Core idea｜核心思想
 
-In this framework,
+In this Model,
 
 - measurement is an intervention,
 - not a neutral observation,
 - and it reshapes the possibility space.
 
-在本框架中：
+在本模型中：
 
 - 测量是一种判断介入，
 - 而非中性观察，
@@ -58,19 +58,19 @@ It is an orientation of intervention.
 
 ---
 
-## How the framework is organised｜框架结构总览
+## How the model is organised｜框架结构总览
 
-The framework is organised around four layers.
+The model is organised around four layers.
 
-本框架由四个主要层级构成。
+本模型由四个主要层级构成。
 
 ---
 
 ### 1. Core concepts｜核心概念
 
-Defines the fundamental terms used throughout the framework.
+Defines the fundamental terms used throughout the model.
 
-定义框架中使用的基础概念：
+定义模型中使用的基础概念：
 
 - Compassion
 - Measurement
@@ -124,13 +124,13 @@ Lists the foundational assumptions on which the framework operates.
 
 ---
 
-## Position of the framework｜框架立场说明
+## Position of the model｜模型立场说明
 
-This framework is not an adaptive or optimisation-based framework.
+This model is not an adaptive or optimisation-based model.
 
 It is an orientation-based intervention framework.
 
-本框架不是自适应或优化导向框架，
+本模型不是自适应或优化导向框架，
 而是以判断介入取向为核心的结构性框架。
 
 → See:  
@@ -158,7 +158,7 @@ This framework is in an early research and exploration stage.
 
 The wiki will evolve as concepts, constraints, and examples are refined.
 
-本框架目前处于研究与探索阶段，
+本模型目前处于研究与探索阶段，
 内容将随着结构澄清与实践反思持续更新。
 
 ---
@@ -178,5 +178,5 @@ Recommended reading order:
 
 ## One-line summary
 
-This framework studies how judgments reshape the space of possible futures,
+This model studies how judgments reshape the space of possible futures,
 rather than how to select better answers.
